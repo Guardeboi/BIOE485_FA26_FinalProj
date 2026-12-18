@@ -1,6 +1,8 @@
 # BIOE 485 Final Project: sparse-array ultrasound reconstruction
 
-Rohit Datta, Migul Jain. Regularized least-squares reconstruction from sparse ultrasound array data,
+Team Members: Rohit Datta, Migul Jain
+
+Regularized least-squares reconstruction from sparse ultrasound array data,
 solved with gradient descent, Nesterov acceleration and L-BFGS.
 
 ## Contents
