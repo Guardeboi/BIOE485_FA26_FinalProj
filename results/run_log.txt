@@ -1,0 +1,35 @@
+16:23:10 ===== stage sparsity
+16:23:12 grid (273, 234) = 63882 px, A (1392640, 63882) nnz 57.0M
+16:23:24 keep 1.0
+16:24:29    CG 6.5s info=0  kappa=99.9  (bound 101)
+16:25:05    GD           relerr@300=3.69e-03  subopt=5.3e-06  it(1e-2)=231  80 ms/it
+16:25:40    NAG          relerr@300=1.84e-04  subopt=1.4e-08  it(1e-2)=76  79 ms/it
+16:26:15    NAG-restart  relerr@300=4.97e-10  subopt=1.0e-16  it(1e-2)=76  80 ms/it
+16:26:51    L-BFGS       relerr@300=1.06e-10  subopt=7.3e-16  it(1e-2)=17  83 ms/it
+/Users/miguljain/Library/Python/3.9/lib/python/site-packages/skimage/metrics/simple_metrics.py:168: RuntimeWarning: divide by zero encountered in scalar divide
+  return 10 * np.log10((data_range**2) / err)
+16:26:51 saved sparsity
+16:26:51 keep 0.75
+16:27:42    CG 5.2s info=0  kappa=99.9  (bound 101)
+16:28:09    GD           relerr@300=4.39e-03  subopt=7.2e-06  it(1e-2)=241  62 ms/it
+16:28:36    NAG          relerr@300=2.10e-04  subopt=1.8e-08  it(1e-2)=77  61 ms/it
+16:29:04    NAG-restart  relerr@300=2.10e-04  subopt=1.8e-08  it(1e-2)=77  61 ms/it
+16:29:32    L-BFGS       relerr@300=9.40e-11  subopt=1.0e-16  it(1e-2)=17  64 ms/it
+16:29:32 saved sparsity
+16:29:32 keep 0.5
+16:30:01    CG 3.3s info=0  kappa=100.0  (bound 101)
+16:30:19    GD           relerr@300=5.75e-03  subopt=1.2e-05  it(1e-2)=259  40 ms/it
+16:30:37    NAG          relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  42 ms/it
+16:30:55    NAG-restart  relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  40 ms/it
+16:31:13    L-BFGS       relerr@300=1.05e-10  subopt=1.0e-16  it(1e-2)=18  42 ms/it
+16:31:14 saved sparsity
+16:31:14 keep 0.25
+16:31:28    CG 1.7s info=0  kappa=100.0  (bound 101)
+16:31:37    GD           relerr@300=8.67e-03  subopt=2.5e-05  it(1e-2)=289  20 ms/it
+16:31:46    NAG          relerr@300=3.52e-04  subopt=4.4e-08  it(1e-2)=85  20 ms/it
+16:31:55    NAG-restart  relerr@300=2.77e-07  subopt=1.7e-14  it(1e-2)=85  20 ms/it
+16:32:05    L-BFGS       relerr@300=1.03e-10  subopt=1.0e-16  it(1e-2)=19  22 ms/it
+16:32:05 saved sparsity
+16:32:05 ===== stage sparsity done in 536s
+16:32:05 ===== stage reg
+16:32:20 identity lam_rel 0.0001

@@ -1,0 +1,117 @@
+16:39:59 ===== stage reg
+16:40:13 identity lam_rel 0.0001
+16:41:44    CG its=695 info=0  kappa_eff(Krylov)=9697.7  kappa(full)=9902.0
+16:42:02    GD           relerr@300=3.69e-01  subopt=1.5e-02  it(1e-2)=None  40 ms/it
+16:42:19    NAG          relerr@300=2.42e-02  subopt=2.2e-05  it(1e-2)=None  40 ms/it
+16:42:37    NAG-restart  relerr@300=2.42e-02  subopt=2.2e-05  it(1e-2)=None  40 ms/it
+16:42:55    L-BFGS       relerr@300=1.36e-04  subopt=2.7e-10  it(1e-2)=149  42 ms/it
+16:42:55 saved reg
+16:42:55 identity lam_rel 0.001
+16:43:33    CG its=239 info=0  kappa_eff(Krylov)=972.4  kappa(full)=991.1
+16:43:50    GD           relerr@300=1.90e-01  subopt=6.4e-03  it(1e-2)=None  39 ms/it
+16:44:07    NAG          relerr@300=5.34e-03  subopt=4.9e-06  it(1e-2)=213  39 ms/it
+16:44:25    NAG-restart  relerr@300=5.34e-03  subopt=4.9e-06  it(1e-2)=213  39 ms/it
+16:44:43    L-BFGS       relerr@300=3.58e-10  subopt=1.2e-14  it(1e-2)=48  41 ms/it
+16:44:43 saved reg
+16:44:43 identity lam_rel 0.01
+16:45:01    CG its=83 info=0  kappa_eff(Krylov)=97.6  kappa(full)=100.0
+16:45:19    GD           relerr@300=5.75e-03  subopt=1.2e-05  it(1e-2)=259  39 ms/it
+16:45:36    NAG          relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  39 ms/it
+16:45:53    NAG-restart  relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  39 ms/it
+16:46:12    L-BFGS       relerr@300=1.04e-10  subopt=1.0e-16  it(1e-2)=18  42 ms/it
+16:46:12 saved reg
+16:46:12 identity lam_rel 0.1
+16:46:24    CG its=30 info=0  kappa_eff(Krylov)=10.6  kappa(full)=10.9
+16:46:41    GD           relerr@300=3.89e-11  subopt=3.9e-14  it(1e-2)=38  39 ms/it
+16:46:59    NAG          relerr@300=9.88e-11  subopt=1.4e-14  it(1e-2)=25  39 ms/it
+16:47:16    NAG-restart  relerr@300=3.89e-11  subopt=3.9e-14  it(1e-2)=15  39 ms/it
+16:47:34    L-BFGS       relerr@300=3.89e-11  subopt=3.9e-14  it(1e-2)=5  41 ms/it
+16:47:34 saved reg
+16:47:34 smooth lam_rel 0.0001
+16:48:42    CG its=520 info=0  kappa_eff(Krylov)=5639.6  kappa(full)=nan
+16:49:00    GD           relerr@300=2.62e-01  subopt=1.0e-02  it(1e-2)=None  40 ms/it
+16:49:17    NAG          relerr@300=1.01e-02  subopt=9.8e-06  it(1e-2)=None  40 ms/it
+16:49:35    NAG-restart  relerr@300=1.01e-02  subopt=9.8e-06  it(1e-2)=None  40 ms/it
+16:49:53    L-BFGS       relerr@300=5.23e-06  subopt=5.8e-13  it(1e-2)=97  42 ms/it
+16:49:53 saved reg
+16:49:53 smooth lam_rel 0.001
+16:50:26    CG its=205 info=0  kappa_eff(Krylov)=770.7  kappa(full)=nan
+16:50:43    GD           relerr@300=5.45e-02  subopt=7.6e-04  it(1e-2)=None  40 ms/it
+16:51:01    NAG          relerr@300=1.53e-03  subopt=6.2e-07  it(1e-2)=129  40 ms/it
+16:51:19    NAG-restart  relerr@300=1.53e-03  subopt=6.2e-07  it(1e-2)=129  40 ms/it
+16:51:37    L-BFGS       relerr@300=3.03e-10  subopt=2.4e-15  it(1e-2)=30  42 ms/it
+16:51:37 saved reg
+16:51:37 smooth lam_rel 0.01
+16:51:56    CG its=91 info=0  kappa_eff(Krylov)=128.2  kappa(full)=nan
+16:52:14    GD           relerr@300=7.01e-03  subopt=1.2e-05  it(1e-2)=269  40 ms/it
+16:52:32    NAG          relerr@300=2.80e-04  subopt=2.2e-08  it(1e-2)=78  40 ms/it
+16:52:49    NAG-restart  relerr@300=2.10e-04  subopt=1.2e-08  it(1e-2)=78  40 ms/it
+16:53:07    L-BFGS       relerr@300=1.49e-10  subopt=9.1e-15  it(1e-2)=18  42 ms/it
+16:53:08 saved reg
+16:53:08 smooth lam_rel 0.1
+16:53:27    CG its=88 info=0  kappa_eff(Krylov)=76.7  kappa(full)=nan
+16:53:44    GD           relerr@300=1.47e-02  subopt=3.3e-05  it(1e-2)=None  40 ms/it
+16:54:02    NAG          relerr@300=4.70e-04  subopt=3.9e-08  it(1e-2)=92  40 ms/it
+16:54:20    NAG-restart  relerr@300=4.70e-04  subopt=3.9e-08  it(1e-2)=92  40 ms/it
+16:54:38    L-BFGS       relerr@300=3.15e-10  subopt=4.1e-14  it(1e-2)=19  42 ms/it
+16:54:38 saved reg
+16:54:38 ===== stage reg done in 880s
+16:54:38 ===== stage noise
+16:54:53 SNR inf
+16:55:17    GD           relerr@300=5.75e-03  subopt=1.2e-05  it(1e-2)=259  40 ms/it
+16:55:35    NAG          relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  40 ms/it
+16:55:52    NAG-restart  relerr@300=2.56e-04  subopt=2.6e-08  it(1e-2)=80  40 ms/it
+16:56:10    L-BFGS       relerr@300=1.05e-10  subopt=1.0e-16  it(1e-2)=18  42 ms/it
+16:56:32 saved noise
+16:56:32 SNR 20.0
+16:56:55    GD           relerr@300=6.11e-03  subopt=1.4e-05  it(1e-2)=263  39 ms/it
+16:57:13    NAG          relerr@300=2.69e-04  subopt=2.9e-08  it(1e-2)=81  39 ms/it
+16:57:30    NAG-restart  relerr@300=2.69e-04  subopt=2.9e-08  it(1e-2)=81  39 ms/it
+16:57:48    L-BFGS       relerr@300=8.63e-11  subopt=1.0e-16  it(1e-2)=18  41 ms/it
+16:58:10 saved noise
+16:58:10 SNR 10.0
+16:58:33    GD           relerr@300=8.10e-03  subopt=2.6e-05  it(1e-2)=284  39 ms/it
+16:58:50    NAG          relerr@300=3.43e-04  subopt=5.0e-08  it(1e-2)=84  39 ms/it
+16:59:07    NAG-restart  relerr@300=2.77e-10  subopt=7.3e-15  it(1e-2)=75  39 ms/it
+16:59:25    L-BFGS       relerr@300=9.44e-11  subopt=2.2e-14  it(1e-2)=19  41 ms/it
+16:59:47 saved noise
+16:59:47 SNR 0.0
+17:00:12    GD           relerr@300=1.11e-02  subopt=6.0e-05  it(1e-2)=None  41 ms/it
+17:00:30    NAG          relerr@300=4.62e-04  subopt=1.1e-07  it(1e-2)=103  40 ms/it
+17:00:47    NAG-restart  relerr@300=6.09e-11  subopt=1.0e-16  it(1e-2)=52  39 ms/it
+17:01:05    L-BFGS       relerr@300=6.09e-11  subopt=8.1e-15  it(1e-2)=19  42 ms/it
+17:01:29 saved noise
+17:01:29 ===== stage noise done in 410s
+17:01:29 ===== stage pattern
+17:01:48 random seed 0: DAS {'psnr': np.float64(18.953045732837293), 'ssim': np.float64(0.44657580674304703), 'relerr': 0.643966548332296, 'cnr0': 0.7371920964312169, 'contrast0_db': -4.985586229598197, 'cnr1': 0.48748072658536445, 'contrast1_db': -3.3247946378667415}
+17:01:48                LS  {'psnr': np.float64(19.254478905720884), 'ssim': np.float64(0.42385282364582144), 'relerr': 0.6661649948643664, 'cnr0': 0.6521200866092018, 'contrast0_db': -4.523270152092543, 'cnr1': 0.4252672582245195, 'contrast1_db': -2.921155575639488}
+17:01:51 random seed 1: DAS {'psnr': np.float64(19.059733717023803), 'ssim': np.float64(0.44930118506958494), 'relerr': 0.6291474505560406, 'cnr0': 0.6657686667291252, 'contrast0_db': -4.715373971460458, 'cnr1': 0.5178269600895131, 'contrast1_db': -3.4608427842053615}
+17:01:51                LS  {'psnr': np.float64(19.247397668023126), 'ssim': np.float64(0.42238187212696915), 'relerr': 0.6598947679200823, 'cnr0': 0.6218565776743795, 'contrast0_db': -4.383110992645604, 'cnr1': 0.46146908797438435, 'contrast1_db': -3.0806712549455666}
+17:01:54 random seed 2: DAS {'psnr': np.float64(19.052237667038405), 'ssim': np.float64(0.44015690557020887), 'relerr': 0.6452168642508204, 'cnr0': 0.7668749711481105, 'contrast0_db': -5.656999606287366, 'cnr1': 0.5053592205448898, 'contrast1_db': -3.416088946857298}
+17:01:54                LS  {'psnr': np.float64(19.23439360394302), 'ssim': np.float64(0.41306859245918615), 'relerr': 0.669273271858848, 'cnr0': 0.6784194552818137, 'contrast0_db': -4.8951351952183675, 'cnr1': 0.4695871615500763, 'contrast1_db': -3.192225766220362}
+17:01:57 regular seed 0: DAS {'psnr': np.float64(19.100324896377053), 'ssim': np.float64(0.4393280818070752), 'relerr': 0.6402921725660755, 'cnr0': 0.8713441076555066, 'contrast0_db': -6.211551204882383, 'cnr1': 0.5863903341196319, 'contrast1_db': -4.047867998291087}
+17:01:57                LS  {'psnr': np.float64(19.24738560221941), 'ssim': np.float64(0.4182193775316666), 'relerr': 0.6679349620335971, 'cnr0': 0.7020970912580006, 'contrast0_db': -4.928308119025155, 'cnr1': 0.5458553258808648, 'contrast1_db': -3.744020539998612}
+17:01:57 saved pattern
+17:01:57 ===== stage pattern done in 29s
+17:01:57 ===== stage sim
+17:02:43 sim snr 30.0 keep 1.0: das: psnr 12.5 ssim 0.27 cnr 0.80; ls_0.001: psnr 34.6 ssim 0.96 cnr 1.90; ls_0.01: psnr 24.0 ssim 0.87 cnr 1.82; ls_0.1: psnr 17.0 ssim 0.56 cnr 1.51
+17:03:05 sim snr 30.0 keep 0.5: das: psnr 12.3 ssim 0.26 cnr 0.80; ls_0.001: psnr 30.4 ssim 0.95 cnr 1.85; ls_0.01: psnr 22.0 ssim 0.83 cnr 1.70; ls_0.1: psnr 16.5 ssim 0.53 cnr 1.40
+17:03:15 sim snr 30.0 keep 0.25: das: psnr 12.5 ssim 0.24 cnr 0.70; ls_0.001: psnr 25.8 ssim 0.91 cnr 1.77; ls_0.01: psnr 19.9 ssim 0.73 cnr 1.56; ls_0.1: psnr 15.8 ssim 0.47 cnr 1.26
+17:03:57 sim snr 10.0 keep 1.0: das: psnr 12.5 ssim 0.27 cnr 0.80; ls_0.001: psnr 22.8 ssim 0.85 cnr 1.53; ls_0.01: psnr 21.9 ssim 0.83 cnr 1.64; ls_0.1: psnr 17.0 ssim 0.56 cnr 1.48
+17:04:18 sim snr 10.0 keep 0.5: das: psnr 12.3 ssim 0.26 cnr 0.80; ls_0.001: psnr 20.9 ssim 0.76 cnr 1.32; ls_0.01: psnr 20.4 ssim 0.77 cnr 1.49; ls_0.1: psnr 16.4 ssim 0.52 cnr 1.36
+17:04:29 sim snr 10.0 keep 0.25: das: psnr 12.5 ssim 0.24 cnr 0.68; ls_0.001: psnr 18.8 ssim 0.63 cnr 1.09; ls_0.01: psnr 18.4 ssim 0.66 cnr 1.30; ls_0.1: psnr 15.5 ssim 0.46 cnr 1.19
+/Users/miguljain/Library/Python/3.9/lib/python/site-packages/skimage/metrics/simple_metrics.py:168: RuntimeWarning: divide by zero encountered in scalar divide
+  return 10 * np.log10((data_range**2) / err)
+/Users/miguljain/dlcv-fa26-mps/bioe485-project/code/metrics.py:45: RuntimeWarning: divide by zero encountered in log10
+  "contrast_db": float(20 * np.log10(mi / mo))}
+17:04:29 saved sim
+17:04:29 ===== stage sim done in 152s
+17:04:29 ===== stage points
+17:04:32 points grid (217, 163), A nnz 26.2M
+17:04:48 points random 1.0: DAS: fwhm 0.359mm psl -26.4dB; LS 0.001: fwhm 0.275mm psl -14.0dB; LS 0.01: fwhm 0.293mm psl -15.8dB
+17:04:57 points random 0.5: DAS: fwhm 0.372mm psl -21.7dB; LS 0.001: fwhm 0.279mm psl -14.5dB; LS 0.01: fwhm 0.299mm psl -14.8dB
+17:05:13 points regular 0.5: DAS: fwhm 0.358mm psl -26.3dB; LS 0.001: fwhm 0.267mm psl -14.2dB; LS 0.01: fwhm 0.290mm psl -15.6dB
+17:05:21 points random 0.25: DAS: fwhm 0.370mm psl -18.6dB; LS 0.001: fwhm 0.279mm psl -12.3dB; LS 0.01: fwhm 0.308mm psl -16.7dB
+17:05:29 points regular 0.25: DAS: fwhm 0.358mm psl -21.3dB; LS 0.001: fwhm 0.279mm psl -15.3dB; LS 0.01: fwhm 0.297mm psl -17.1dB
+17:05:29 saved points
+17:05:29 ===== stage points done in 60s

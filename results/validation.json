@@ -1,0 +1,24 @@
+{
+ "adjoint_rel_mismatch": 6.350380127760223e-15,
+ "gradcheck_identity": [
+  4.275033511259445e-11,
+  2.2759761039190243e-10
+ ],
+ "gradcheck_smooth": [
+  6.54122595842927e-11,
+  4.342193298802264e-11
+ ],
+ "cg_time_s": 1.08723783493042,
+ "cg_info": 0,
+ "L_data": 2278.84268518438,
+ "lam": 22.788426851843802,
+ "GD_iters": 3000,
+ "GD_relerr_to_xstar": 6.907558949378766e-13,
+ "GD_rel_subopt": 0.0,
+ "NAG_iters": 1500,
+ "NAG_relerr_to_xstar": 4.6230729038669114e-08,
+ "NAG_rel_subopt": 0.0,
+ "L-BFGS_iters": 400,
+ "L-BFGS_relerr_to_xstar": 6.907275126690514e-13,
+ "L-BFGS_rel_subopt": 0.0
+}
